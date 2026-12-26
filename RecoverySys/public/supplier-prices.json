@@ -11,7 +11,7 @@
       "price": 91.11,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-024-s",
@@ -23,7 +23,7 @@
       "price": 99.94,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-030-n",
@@ -35,7 +35,7 @@
       "price": 97.91,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-030-s",
@@ -47,7 +47,7 @@
       "price": 104.95,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-030-sl",
@@ -59,7 +59,7 @@
       "price": 208.06,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-030-s",
@@ -71,7 +71,7 @@
       "price": 190.38,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-036-n",
@@ -83,7 +83,7 @@
       "price": 121.03,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-036-s",
@@ -95,7 +95,7 @@
       "price": 121.03,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-036-n",
@@ -107,7 +107,7 @@
       "price": 170.5,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-036-sl",
@@ -119,7 +119,7 @@
       "price": 216.22,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-042-n",
@@ -131,7 +131,7 @@
       "price": 137.15,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-048-n",
@@ -143,7 +143,7 @@
       "price": 161.21,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-048-n",
@@ -155,7 +155,7 @@
       "price": 186.3,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-048-s",
@@ -167,7 +167,7 @@
       "price": 228.46,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-060-n",
@@ -179,7 +179,7 @@
       "price": 195.01,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-060-n",
@@ -191,7 +191,7 @@
       "price": 244.78,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-060-s",
@@ -203,7 +203,7 @@
       "price": 305.97,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-072-n",
@@ -215,7 +215,7 @@
       "price": 285.57,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-072-s",
@@ -227,7 +227,7 @@
       "price": 360.37,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-084-n",
@@ -239,7 +239,7 @@
       "price": 375.66,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-084-s",
@@ -251,7 +251,7 @@
       "price": 469.16,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-096-n",
@@ -263,7 +263,7 @@
       "price": 440.41,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-096-s",
@@ -275,7 +275,7 @@
       "price": 548.88,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-120-n",
@@ -287,7 +287,7 @@
       "price": 547.06,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "ifc-120-s",
@@ -299,7 +299,7 @@
       "price": 685.59,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-012-n",
@@ -311,7 +311,7 @@
       "price": 77.51,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-012-s",
@@ -323,7 +323,7 @@
       "price": 87.51,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-015-n",
@@ -335,7 +335,7 @@
       "price": 78.87,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-015-s",
@@ -347,7 +347,7 @@
       "price": 88.2,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-018-n",
@@ -359,7 +359,7 @@
       "price": 81.59,
       "currency": "USD",
       "stock": "out-of-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "cfc-018-s",
@@ -371,7 +371,7 @@
       "price": 89.65,
       "currency": "USD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:09.578Z"
+      "fetchedAt": "2026-12-26T05:59:56.761Z"
     },
     {
       "partId": "hx-024",
@@ -380,10 +380,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "24 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195913932894",
-      "price": 18,
-      "currency": "USD",
+      "price": 27,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "el-024",
@@ -392,10 +392,10 @@
       "productTitle": "Rocketman Elliptical Parachutes",
       "variantTitle": "24 in.",
       "url": "https://www.the-rocketman.com/products/rocketman-elliptical-parachutes-1?variant=42177654030430",
-      "price": 70,
-      "currency": "USD",
+      "price": 102,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "px-02",
@@ -404,10 +404,10 @@
       "productTitle": "Ballistic Mach II Drogue Parachutes",
       "variantTitle": "2 ft.",
       "url": "https://www.the-rocketman.com/products/ballistic-mach-ii-parachutes?variant=42190381482078",
-      "price": 75.5,
-      "currency": "USD",
+      "price": 110,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-030",
@@ -416,10 +416,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "30 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195913965662",
-      "price": 24,
-      "currency": "USD",
+      "price": 35,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-036",
@@ -428,10 +428,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "36 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195913998430",
-      "price": 28,
-      "currency": "USD",
+      "price": 41,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "el-036",
@@ -440,10 +440,10 @@
       "productTitle": "Rocketman Elliptical Parachutes",
       "variantTitle": "36 in.",
       "url": "https://www.the-rocketman.com/products/rocketman-elliptical-parachutes-1?variant=42177654063198",
-      "price": 85,
-      "currency": "USD",
+      "price": 124,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "px-03",
@@ -452,10 +452,10 @@
       "productTitle": "Ballistic Mach II Drogue Parachutes",
       "variantTitle": "3 ft.",
       "url": "https://www.the-rocketman.com/products/ballistic-mach-ii-parachutes?variant=42190381514846",
-      "price": 95.5,
-      "currency": "USD",
+      "price": 140,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-042",
@@ -464,10 +464,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "42 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195914031198",
-      "price": 32,
-      "currency": "USD",
+      "price": 47,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-048",
@@ -476,10 +476,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "48 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195914063966",
-      "price": 36,
-      "currency": "USD",
+      "price": 53,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "el-048",
@@ -488,10 +488,10 @@
       "productTitle": "Rocketman Elliptical Parachutes",
       "variantTitle": "48 in.",
       "url": "https://www.the-rocketman.com/products/rocketman-elliptical-parachutes-1?variant=42177654095966",
-      "price": 100,
-      "currency": "USD",
+      "price": 146,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "px-04",
@@ -500,10 +500,10 @@
       "productTitle": "Ballistic Mach II Drogue Parachutes",
       "variantTitle": "4 ft.",
       "url": "https://www.the-rocketman.com/products/ballistic-mach-ii-parachutes?variant=42190381547614",
-      "price": 120,
-      "currency": "USD",
+      "price": 175,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-060",
@@ -512,10 +512,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "60 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195914096734",
-      "price": 42,
-      "currency": "USD",
+      "price": 62,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "el-060",
@@ -524,10 +524,10 @@
       "productTitle": "Rocketman Elliptical Parachutes",
       "variantTitle": "60 in.",
       "url": "https://www.the-rocketman.com/products/rocketman-elliptical-parachutes-1?variant=42177654128734",
-      "price": 115,
-      "currency": "USD",
+      "price": 168,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "px-05",
@@ -536,10 +536,10 @@
       "productTitle": "Ballistic Mach II Drogue Parachutes",
       "variantTitle": "5 ft.",
       "url": "https://www.the-rocketman.com/products/ballistic-mach-ii-parachutes?variant=42190381580382",
-      "price": 135,
-      "currency": "USD",
+      "price": 197,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-072",
@@ -548,10 +548,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "72 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195914129502",
-      "price": 55,
-      "currency": "USD",
+      "price": 81,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "el-072",
@@ -560,10 +560,10 @@
       "productTitle": "Rocketman Elliptical Parachutes",
       "variantTitle": "72 in.",
       "url": "https://www.the-rocketman.com/products/rocketman-elliptical-parachutes-1?variant=42177654161502",
-      "price": 150,
-      "currency": "USD",
+      "price": 219,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "px-06",
@@ -572,10 +572,10 @@
       "productTitle": "Ballistic Mach II Drogue Parachutes",
       "variantTitle": "6 ft.",
       "url": "https://www.the-rocketman.com/products/ballistic-mach-ii-parachutes?variant=42190381613150",
-      "price": 150,
-      "currency": "USD",
+      "price": 219,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-084",
@@ -584,10 +584,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "84 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195914162270",
-      "price": 90,
-      "currency": "USD",
+      "price": 132,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "el-084",
@@ -596,10 +596,10 @@
       "productTitle": "Rocketman Elliptical Parachutes",
       "variantTitle": "84 in.",
       "url": "https://www.the-rocketman.com/products/rocketman-elliptical-parachutes-1?variant=42177654194270",
-      "price": 200,
-      "currency": "USD",
+      "price": 292,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "px-07",
@@ -608,10 +608,10 @@
       "productTitle": "Ballistic Mach II Drogue Parachutes",
       "variantTitle": "7 ft.",
       "url": "https://www.the-rocketman.com/products/ballistic-mach-ii-parachutes?variant=42190381645918",
-      "price": 175,
-      "currency": "USD",
+      "price": 255,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-096",
@@ -620,10 +620,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "96 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195914195038",
-      "price": 100,
-      "currency": "USD",
+      "price": 146,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "el-096",
@@ -632,10 +632,10 @@
       "productTitle": "Rocketman Elliptical Parachutes",
       "variantTitle": "96 in.",
       "url": "https://www.the-rocketman.com/products/rocketman-elliptical-parachutes-1?variant=42177654227038",
-      "price": 220,
-      "currency": "USD",
+      "price": 321,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "px-08",
@@ -644,10 +644,10 @@
       "productTitle": "Ballistic Mach II Drogue Parachutes",
       "variantTitle": "8 ft.",
       "url": "https://www.the-rocketman.com/products/ballistic-mach-ii-parachutes?variant=42190381678686",
-      "price": 195,
-      "currency": "USD",
+      "price": 284,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "px-09",
@@ -656,10 +656,10 @@
       "productTitle": "Ballistic Mach II Drogue Parachutes",
       "variantTitle": "9 ft.",
       "url": "https://www.the-rocketman.com/products/ballistic-mach-ii-parachutes?variant=42190381711454",
-      "price": 210,
-      "currency": "USD",
+      "price": 306,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-120",
@@ -668,10 +668,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "120 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195914227806",
-      "price": 113,
-      "currency": "USD",
+      "price": 165,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "el-120",
@@ -680,10 +680,10 @@
       "productTitle": "Rocketman Elliptical Parachutes",
       "variantTitle": "120 in.",
       "url": "https://www.the-rocketman.com/products/rocketman-elliptical-parachutes-1?variant=42177654259806",
-      "price": 290,
-      "currency": "USD",
+      "price": 423,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "px-10",
@@ -692,10 +692,10 @@
       "productTitle": "Ballistic Mach II Drogue Parachutes",
       "variantTitle": "10 ft.",
       "url": "https://www.the-rocketman.com/products/ballistic-mach-ii-parachutes?variant=42190381744222",
-      "price": 235,
-      "currency": "USD",
+      "price": 343,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-009",
@@ -704,10 +704,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "9 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195913801822",
-      "price": 9,
-      "currency": "USD",
+      "price": 14,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-012",
@@ -716,10 +716,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "12 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195913834590",
-      "price": 10,
-      "currency": "USD",
+      "price": 15,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-015",
@@ -728,10 +728,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "15 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195913867358",
-      "price": 12,
-      "currency": "USD",
+      "price": 18,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hx-018",
@@ -740,10 +740,10 @@
       "productTitle": "Hexagon Model Rocketry Parachutes",
       "variantTitle": "18 in.",
       "url": "https://www.the-rocketman.com/products/hexagon-model-rocketry-parachutes?variant=42195913900126",
-      "price": 15,
-      "currency": "USD",
+      "price": 22,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "jl-chute-release",
@@ -752,10 +752,10 @@
       "productTitle": "Jolly Logic Chute Release",
       "variantTitle": "Default Title",
       "url": "https://www.the-rocketman.com/products/chute-release?variant=42200307892318",
-      "price": 139.95,
-      "currency": "USD",
+      "price": 204,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "jl-altimeter-two",
@@ -764,10 +764,10 @@
       "productTitle": "AltimeterTwo",
       "variantTitle": "Default Title",
       "url": "https://www.the-rocketman.com/products/altimetertwo?variant=42200287903838",
-      "price": 79.95,
-      "currency": "USD",
+      "price": 117,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.056Z"
+      "fetchedAt": "2026-12-26T05:59:57.374Z"
     },
     {
       "partId": "hs-024-cl",
@@ -776,10 +776,10 @@
       "productTitle": "24\" (15.28\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($22.00) / No",
       "url": "https://www.spherachutes.com/products/24-inch-spherachute?variant=41480186659071",
-      "price": 22,
-      "currency": "USD",
+      "price": 33,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-024-hd",
@@ -788,10 +788,10 @@
       "productTitle": "24\" (15.28\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Heavy Duty ($32.25) / No",
       "url": "https://www.spherachutes.com/products/24-inch-spherachute?variant=41480186724607",
-      "price": 32.25,
-      "currency": "USD",
+      "price": 47,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-024-ul",
@@ -800,10 +800,10 @@
       "productTitle": "24\" (15.28\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($29.50) / No",
       "url": "https://www.spherachutes.com/products/24-inch-spherachute?variant=41480186790143",
-      "price": 29.5,
-      "currency": "USD",
+      "price": 43,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-030-cl",
@@ -812,10 +812,10 @@
       "productTitle": "30\" (19.10\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($31.00) / No",
       "url": "https://www.spherachutes.com/products/30-inch-spherachute?variant=41482069147903",
-      "price": 31,
-      "currency": "USD",
+      "price": 46,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-030-hd",
@@ -824,10 +824,10 @@
       "productTitle": "30\" (19.10\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Heavy Duty ($39.00) / No",
       "url": "https://www.spherachutes.com/products/30-inch-spherachute?variant=41482069213439",
-      "price": 39,
-      "currency": "USD",
+      "price": 57,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-030-ul",
@@ -836,10 +836,10 @@
       "productTitle": "30\" (19.10\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($45.00) / No",
       "url": "https://www.spherachutes.com/products/30-inch-spherachute?variant=41482069278975",
-      "price": 45,
-      "currency": "USD",
+      "price": 66,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-036-cl",
@@ -848,10 +848,10 @@
       "productTitle": "36\" (22.92\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($38.00) / No",
       "url": "https://www.spherachutes.com/products/36-inch-spherachute?variant=41482236100863",
-      "price": 38,
-      "currency": "USD",
+      "price": 56,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-036-hd",
@@ -860,10 +860,10 @@
       "productTitle": "36\" (22.92\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Heavy Duty ($43.75) / No",
       "url": "https://www.spherachutes.com/products/36-inch-spherachute?variant=41482236166399",
-      "price": 43.75,
-      "currency": "USD",
+      "price": 64,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-036-ul",
@@ -872,10 +872,10 @@
       "productTitle": "36\" (22.92\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($56.25) / No",
       "url": "https://www.spherachutes.com/products/36-inch-spherachute?variant=41482236231935",
-      "price": 56.25,
-      "currency": "USD",
+      "price": 82,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-042-cl",
@@ -884,10 +884,10 @@
       "productTitle": "42\" (26.74\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($50.50) / No",
       "url": "https://www.spherachutes.com/products/42-inch-spherachute?variant=41482265002239",
-      "price": 50.5,
-      "currency": "USD",
+      "price": 74,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-042-hd",
@@ -896,10 +896,10 @@
       "productTitle": "42\" (26.74\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Heavy Duty ($58.75) / No",
       "url": "https://www.spherachutes.com/products/42-inch-spherachute?variant=41482265067775",
-      "price": 58.75,
-      "currency": "USD",
+      "price": 86,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-042-ul",
@@ -908,10 +908,10 @@
       "productTitle": "42\" (26.74\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($67.75) / No",
       "url": "https://www.spherachutes.com/products/42-inch-spherachute?variant=41482265133311",
-      "price": 67.75,
-      "currency": "USD",
+      "price": 99,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-048-cl",
@@ -920,10 +920,10 @@
       "productTitle": "48\" (30.56\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($57.50) / No",
       "url": "https://www.spherachutes.com/products/48-inch-spherachute?variant=41482280829183",
-      "price": 57.5,
-      "currency": "USD",
+      "price": 84,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-048-hd",
@@ -932,10 +932,10 @@
       "productTitle": "48\" (30.56\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Heavy Duty ($64.50) / No",
       "url": "https://www.spherachutes.com/products/48-inch-spherachute?variant=41482280894719",
-      "price": 64.5,
-      "currency": "USD",
+      "price": 94,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-048-ul",
@@ -944,10 +944,10 @@
       "productTitle": "48\" (30.56\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($79.25) / No",
       "url": "https://www.spherachutes.com/products/48-inch-spherachute?variant=41482280960255",
-      "price": 79.25,
-      "currency": "USD",
+      "price": 116,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-054-cl",
@@ -956,10 +956,10 @@
       "productTitle": "54\" (34.38\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($66.75) / No",
       "url": "https://www.spherachutes.com/products/54-inch-spherachute?variant=41482289971455",
-      "price": 66.75,
-      "currency": "USD",
+      "price": 98,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-054-hd",
@@ -968,10 +968,10 @@
       "productTitle": "54\" (34.38\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Heavy Duty ($76.00) / No",
       "url": "https://www.spherachutes.com/products/54-inch-spherachute?variant=41482290036991",
-      "price": 76,
-      "currency": "USD",
+      "price": 111,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-054-ul",
@@ -980,10 +980,10 @@
       "productTitle": "54\" (34.38\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($90.75) / No",
       "url": "https://www.spherachutes.com/products/54-inch-spherachute?variant=41482290102527",
-      "price": 90.75,
-      "currency": "USD",
+      "price": 133,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-060-cl",
@@ -992,10 +992,10 @@
       "productTitle": "60\" (38.20\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($77.00) / No",
       "url": "https://www.spherachutes.com/products/60-inch-spherachute?variant=41482315038975",
-      "price": 77,
-      "currency": "USD",
+      "price": 113,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-060-hd",
@@ -1004,10 +1004,10 @@
       "productTitle": "60\" (38.20\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Heavy Duty ($88.50) / No",
       "url": "https://www.spherachutes.com/products/60-inch-spherachute?variant=41482315104511",
-      "price": 88.5,
-      "currency": "USD",
+      "price": 129,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-060-ul",
@@ -1016,10 +1016,10 @@
       "productTitle": "60\" (38.20\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($102.25) / No",
       "url": "https://www.spherachutes.com/products/60-inch-spherachute?variant=41482315170047",
-      "price": 102.25,
-      "currency": "USD",
+      "price": 149,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-066-cl",
@@ -1028,10 +1028,10 @@
       "productTitle": "66\" (42.02\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($86.25) / No",
       "url": "https://www.spherachutes.com/products/66-inch-spherachute?variant=41651386450175",
-      "price": 86.25,
-      "currency": "USD",
+      "price": 126,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-066-hd",
@@ -1040,10 +1040,10 @@
       "productTitle": "66\" (42.02\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Heavy Duty ($103.50) / No",
       "url": "https://www.spherachutes.com/products/66-inch-spherachute?variant=41651386515711",
-      "price": 103.5,
-      "currency": "USD",
+      "price": 151,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-066-ul",
@@ -1052,10 +1052,10 @@
       "productTitle": "66\" (42.02\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($113.75) / No",
       "url": "https://www.spherachutes.com/products/66-inch-spherachute?variant=41651386581247",
-      "price": 113.75,
-      "currency": "USD",
+      "price": 166,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-072-cl",
@@ -1064,10 +1064,10 @@
       "productTitle": "72\" (45.84\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($101.25) / No",
       "url": "https://www.spherachutes.com/products/72-inch-spherachute?variant=41651386646783",
-      "price": 101.25,
-      "currency": "USD",
+      "price": 148,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-072-hd",
@@ -1076,10 +1076,10 @@
       "productTitle": "72\" (45.84\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Heavy Duty ($120.75) / No",
       "url": "https://www.spherachutes.com/products/72-inch-spherachute?variant=41651386712319",
-      "price": 120.75,
-      "currency": "USD",
+      "price": 176,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-072-ul",
@@ -1088,10 +1088,10 @@
       "productTitle": "72\" (45.84\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($133.50) / No",
       "url": "https://www.spherachutes.com/products/72-inch-spherachute?variant=41651386777855",
-      "price": 133.5,
-      "currency": "USD",
+      "price": 195,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-084-cl",
@@ -1100,10 +1100,10 @@
       "productTitle": "84\" (53.48\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($146.00) / No",
       "url": "https://www.spherachutes.com/products/84-inch-spherachute?variant=41482362159359",
-      "price": 146,
-      "currency": "USD",
+      "price": 213,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-084-ul",
@@ -1112,10 +1112,10 @@
       "productTitle": "84\" (53.48\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($197.00) / No",
       "url": "https://www.spherachutes.com/products/84-inch-spherachute?variant=42583240933631",
-      "price": 197,
-      "currency": "USD",
+      "price": 287,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-096-cl",
@@ -1124,10 +1124,10 @@
       "productTitle": "96\" (61.12\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($156.50) / No",
       "url": "https://www.spherachutes.com/products/96-inch-spherachute?variant=41482440835327",
-      "price": 156.5,
-      "currency": "USD",
+      "price": 228,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-096-ul",
@@ -1136,10 +1136,10 @@
       "productTitle": "96\" (61.12\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($211.25) / No",
       "url": "https://www.spherachutes.com/products/96-inch-spherachute?variant=42583273472255",
-      "price": 211.25,
-      "currency": "USD",
+      "price": 308,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-108-cl",
@@ -1148,10 +1148,10 @@
       "productTitle": "108\" (68.76\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($202.50) / No",
       "url": "https://www.spherachutes.com/products/108-inch-spherachute?variant=41482441130239",
-      "price": 202.5,
-      "currency": "USD",
+      "price": 295,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-108-ul",
@@ -1160,10 +1160,10 @@
       "productTitle": "108\" (68.76\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($273.25) / No",
       "url": "https://www.spherachutes.com/products/108-inch-spherachute?variant=42583297392895",
-      "price": 273.25,
-      "currency": "USD",
+      "price": 398,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-120-cl",
@@ -1172,10 +1172,10 @@
       "productTitle": "120\" (76.40\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($224.25) / No",
       "url": "https://www.spherachutes.com/products/120-inch-spherachute?variant=41482447814911",
-      "price": 224.25,
-      "currency": "USD",
+      "price": 327,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-120-ul",
@@ -1184,10 +1184,10 @@
       "productTitle": "120\" (76.40\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($302.75) / No",
       "url": "https://www.spherachutes.com/products/120-inch-spherachute?variant=42583299096831",
-      "price": 302.75,
-      "currency": "USD",
+      "price": 441,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-018-cl",
@@ -1196,10 +1196,10 @@
       "productTitle": "18\" (11.46\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Classic ($17.25) / No",
       "url": "https://www.spherachutes.com/products/18-inch-spherachute?variant=41480131936511",
-      "price": 17.25,
-      "currency": "USD",
+      "price": 26,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-018-hd",
@@ -1208,10 +1208,10 @@
       "productTitle": "18\" (11.46\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Heavy Duty ($27.60) / No",
       "url": "https://www.spherachutes.com/products/18-inch-spherachute?variant=41480131969279",
-      "price": 27.6,
-      "currency": "USD",
+      "price": 41,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "hs-018-ul",
@@ -1220,10 +1220,10 @@
       "productTitle": "18\" (11.46\" Diameter) Hemispherical Spherachute",
       "variantTitle": "Ultralight ($23.25) / No",
       "url": "https://www.spherachutes.com/products/18-inch-spherachute?variant=41480132002047",
-      "price": 23.25,
-      "currency": "USD",
+      "price": 34,
+      "currency": "CAD",
       "stock": "in-stock",
-      "fetchedAt": "2026-12-25T18:45:10.419Z"
+      "fetchedAt": "2026-12-26T05:59:57.911Z"
     },
     {
       "partId": "jl-altimeter-three",
